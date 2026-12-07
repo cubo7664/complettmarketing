@@ -285,7 +285,7 @@ p{margin:0 0 1em}a{color:inherit}img{max-width:100%}
 </section>
 
 <style>
-.rec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.rec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
 .rc{border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:8px}
 .rc .ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:#fff;font:800 18px Fraunces,serif}
 .rc h3{font-size:20px}.rc p{font-size:15px;color:var(--soft);margin:0;flex:1}
@@ -296,7 +296,7 @@ p{margin:0 0 1em}a{color:inherit}img{max-width:100%}
 </style>
 <section class="band" id="empfehlungen">
   <div class="wrap">
-    <div class="head"><h2>Werkzeuge und Bücher, die ich selbst nutze</h2><p class="lead">Keine langen Listen, nur was sich in meinen eigenen Shops und Projekten bewährt hat.</p></div>
+    <div class="head"><h2>Bücher und Werkzeuge für deinen Shop</h2><p class="lead">Eine kleine Auswahl an E-Books und Werkzeugen, die beim Verkaufen im Netz wirklich weiterhelfen.</p></div>
     <div class="rec" id="rec"></div>
     <p class="small">* Werbung: Mit einem Stern markierte Links sind Partnerlinks. Kaufst du darüber, bekomme ich eine kleine Provision – für dich ändert sich am Preis nichts.</p>
   </div>
@@ -489,12 +489,14 @@ const pics={mag:'img/mag.jpg',shop:'img/shop.jpg',spur:'img/spur.jpg',log:'img/l
 document.getElementById('proj').innerHTML=proj.map(p=>`<article class="card"><div class="cover">${pics[p[0]]?`<img src="${pics[p[0]]}" alt="${p[2]}" loading="lazy" style="object-position:${p[0]==='mag'?'top':'center'}">`:`<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${defs}${cov[p[0]]}</svg>`}</div><div class="k">${p[1]}</div><h3>${p[2]}</h3><p>${p[3]}</p></article>`).join('');
 
 const rec=[
- ['S','#5e8e3e','Shopify','Das Shopsystem, mit dem ich seit 2014 arbeite. Ideal für Einsteiger ohne Technikwissen.','Kostenlos testen*'],
- ['P','#054c89','Print on Demand','Shirts und Hoodies mit eigenem Design verkaufen, ohne Lager. So läuft mein Textilsortiment.','Anbieter ansehen*'],
- ['B','#3a8fd9','Bücher zur Verkaufspsychologie','Die Bücher, die meinen Blick auf Shops am meisten verändert haben.','Zur Buchliste*'],
- ['K','#111114','KI-Werkzeuge','Mit welchen Tools ich Bilder, Reels und Texte für meine Shops erstelle.','Meine Auswahl*']
+ ['M','#054c89','Shopify-Produktseiten, die verkaufen','„Der Masterflow“: In sieben Schritten zu einer vollständigen Produktseite mit Texten, Anzeigen und SEO.','https://www.digistore24.com/redir/55848/motorradspuren/','Zum Leitfaden*'],
+ ['P','#3a8fd9','130 KI-Prompts für Produkttexte','Fertige Vorlagen für Produktbeschreibungen, Stichpunkte und SEO-Texte für Shopify, Amazon und Etsy.','https://www.digistore24.com/redir/60417/motorradspuren/','Zu den Prompts*'],
+ ['C','#f8ad04','Copywriting lernen','E-Book über Texte, die verkaufen: Überschriften, Nutzen statt Merkmale und klare Aufforderungen.','https://www.digistore24.com/redir/57239/motorradspuren/','Zum E-Book*'],
+ ['G','#111114','ChatGPT für Selbstständige','E-Book: Wie du mit KI im Alltag Zeit sparst – bei Texten, E-Mails, Ideen und Planung.','https://www.digistore24.com/redir/57065/motorradspuren/','Zum E-Book*'],
+ ['K','#054c89','KlickTipp','E-Mail-Marketing für Shops: Newsletter, automatische Mails und Kundenlisten in einem Werkzeug.','https://www.digistore24.com/redir/5609/motorradspuren/','KlickTipp ansehen*'],
+ ['S','#5e8e3e','Shopify','Das Shopsystem, mit dem ich seit 2014 arbeite. Ideal für Einsteiger ohne Technikwissen.','https://www.shopify.com/de','Shopify ansehen']
 ];
-document.getElementById('rec').innerHTML=rec.map(r=>`<article class="rc"><div class="ic" style="background:${r[1]}">${r[0]}</div><h3>${r[2]}</h3><p>${r[3]}</p><a href="#empfehlungen">${r[4]}</a></article>`).join('');
+document.getElementById('rec').innerHTML=rec.map(r=>`<article class="rc"><div class="ic" style="background:${r[1]};color:${r[1]==='#f8ad04'?'#111':'#fff'}">${r[0]}</div><h3>${r[2]}</h3><p>${r[3]}</p><a href="${r[4]}" target="_blank" rel="${r[5].endsWith('*')?'sponsored ':''}noopener">${r[5]}</a></article>`).join('');
 
 /* Winkelhaken mit Bleilettern */
 const st=document.getElementById('stick');
