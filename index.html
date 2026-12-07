@@ -312,7 +312,7 @@ p{margin:0 0 1em}a{color:inherit}img{max-width:100%}
 .me{background:#054c89;color:#fff}
 .me .lead{color:#dbe9f7;max-width:none}.me .tl li{border-top-color:rgba(255,255,255,.3)}.me .tl b{color:#f8ad04}
 .me .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
-.stick{aspect-ratio:5/3;position:relative}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.stats div{background:#fff;color:#111114;border-radius:16px;padding:24px 22px;box-shadow:0 12px 30px rgba(0,0,0,.15)}.stats b{display:block;font:800 clamp(40px,5vw,60px)/1 Fraunces,serif;color:#054c89;margin-bottom:8px}.stats span{font-size:15px;line-height:1.35;display:block}
 .stick svg{position:absolute;inset:0;width:100%;height:100%}
 .tl{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:0}
 .tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:16px}
@@ -322,20 +322,26 @@ p{margin:0 0 1em}a{color:inherit}img{max-width:100%}
 <section class="band me" id="armin">
   <div class="wrap">
     <div>
-      <h2>Vom Bleisatz zum Onlineshop</h2>
-      <p class="lead" style="margin-top:18px">Ich bin gelernter Schriftsetzer und Offsetdrucker. Angefangen habe ich, als Buchstaben noch aus Blei waren. Seitdem habe ich 40 Jahre Berufserfahrung gesammelt, davon 35 Jahre mit meiner eigenen Druckerei. Ich bin Medientechnologe, habe die Ausbildereignungsprüfung abgelegt und war Dozent für Medientechnologie am bfz in Passau. Heute bin ich Herausgeber und Shopbetreiber und gestalte für Kunden Magazine, Shops und Werbung.</p>
+      <h2>Von der Druckerei zum Onlineshop</h2>
+      <p class="lead" style="margin-top:18px">Ich bin gelernter Schriftsetzer und Offsetdrucker und habe 40 Jahre Berufserfahrung in Satz, Druck und Gestaltung. In unserem Familienbetrieb ComplettDruck mit sieben Mitarbeitern habe ich die digitale Umstellung eingeleitet: Corel Draw 2.0 und Photoshop 3.0 auf Windows-PCs, eingeführt und die Mitarbeiter selbst geschult. Später kamen der Abschluss als Medientechnologe, die Ausbildereignungsprüfung und die Arbeit als Dozent für Medientechnologie am bfz in Passau dazu.</p>
       <ul class="tl">
         <li><b>Ausbildung</b><span>Schriftsetzer und Offsetdrucker, später Medientechnologe</span></li>
-        <li><b>1983</b><span>Gründung der Druckerei ComplettDruck</span></li>
-        <li><b>AEVO</b><span>Ausbildereignungsprüfung abgelegt</span></li>
-        <li><b>bfz Passau</b><span>Dozent für Medientechnologie</span></li>
+        <li><b>1983</b><span>mein Vater gründet die Druckerei ComplettDruck</span></li>
+        <li><b>Digital</b><span>Umstellung auf Corel Draw und Photoshop, sieben Mitarbeiter geschult</span></li>
+        <li><b>Vielseitig</b><span>Buchbinder, Siebdrucker, Anzeigenverkauf, Sport- und Landschaftsfotograf</span></li>
+        <li><b>bfz Passau</b><span>Dozent für Medientechnologie, Ausbildereignungsprüfung</span></li>
         <li><b>2012</b><span>erste Ausgabe des GS MotorradMagazin</span></li>
         <li><b>2014</b><span>Start des Onlineshops BMW-GS.SHOP auf Shopify</span></li>
-        <li><b>seit 18 J.</b><span>jährliches Mietermagazin der Wohnungsgenossenschaft Passau</span></li>
-        <li><b>heute</b><span>Verlag, Layoutbüro, Shop- und Social-Media-Beratung</span></li>
+        <li><b>4 Jahre</b><span>Bayerwald Motorrad Hotel Community mit dem Fremdenverkehrsamt Bayerischer Wald</span></li>
+        <li><b>seit 18 J.</b><span>jährliches Mietermagazin der WGP Passau</span></li>
       </ul>
     </div>
-    <div class="stick" aria-hidden="true"><svg viewBox="0 0 500 300" id="stick"></svg></div>
+    <div class="stats">
+      <div><b>40</b><span>Jahre Erfahrung in Satz, Druck und Gestaltung</span></div>
+      <div><b>7</b><span>Mitarbeiter auf digitale Druckvorstufe umgeschult</span></div>
+      <div><b>18</b><span>Jahre Mietermagazin für die WGP Passau</span></div>
+      <div><b>2014</b><span>seit diesem Jahr eigener Shopify-Shop</span></div>
+    </div>
   </div>
 </section>
 
@@ -485,10 +491,10 @@ const proj=[
  ['shop','Shopify · seit 2014','BMW-GS.SHOP','Mein eigener Onlineshop mit Zubehör und eigenen Textil-Designs. Hier teste ich alles, was ich in der Beratung empfehle.'],
  ['spur','Webseite · Podcast','MotorradSpuren','Kostenlose Reiseplattform für Motorradfahrer mit Geschichten, Podcast und Partner-Hotels.'],
  ['log','Buch · Eigenverlag','My Next Ride','Das Reise-Logbuch für Motorradfahrer, gestaltet und verlegt von mir, erhältlich im BMW-GS.SHOP.'],
- ['wgp','Kundenprojekt · jährlich','Mietermagazin WGP','Das Mietermagazin der Wohnungsgenossenschaft Passau – seit 18 Jahren gestaltet und gedruckt.'],
+ ['wgp','Kundenprojekt · jährlich','Mietermagazin WGP','Das Mietermagazin der Wohnungs- und Grundstücksgesellschaft Passau – seit 18 Jahren gestaltet und gedruckt.'],
  ['kdp','Self-Publishing','Logbücher bei Amazon','Eine ganze Reihe von Log- und Malbüchern, die ich selbst gestaltet und bei Amazon veröffentlicht habe.'],
  ['hoam','Shopify · Design','Hoamatladl','Ein eigener bayerischer Shop für Shirts und Trachtenschmuck – vom Logo bis zur Produktseite.'],
- ['druck','Wo alles anfing','ComplettDruck','Meine Druckerei, 35 Jahre lang. Daher kommt mein Wissen über Papier, Farbe und saubere Druckdaten.']
+ ['druck','Wo alles anfing','ComplettDruck','1983 von meinem Vater gegründet, Familienbetrieb mit sieben Mitarbeitern. Hier habe ich die digitale Umstellung eingeführt.']
 ];
 const defs='<defs><linearGradient id="lead" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient></defs>';
 const pics={mag:'img/mag.jpg',shop:'img/shop.jpg',spur:'img/spur.jpg',log:'img/log.jpg'};
@@ -505,7 +511,7 @@ const rec=[
 document.getElementById('rec').innerHTML=rec.map(r=>`<article class="rc"><div class="ic" style="background:${r[1]};color:${r[1]==='#f8ad04'?'#111':'#fff'}">${r[0]}</div><h3>${r[2]}</h3><p>${r[3]}</p><a href="${r[4]}" target="_blank" rel="${r[5].endsWith('*')?'sponsored ':''}noopener">${r[5]}</a></article>`).join('');
 
 /* Winkelhaken mit Bleilettern */
-const st=document.getElementById('stick');
+const st=document.getElementById('stick')||document.createElement('svg');
 const L='ARMIN'.split('');
 st.innerHTML=`<defs><linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9dbe0"/><stop offset="1" stop-color="#8d9098"/></linearGradient><linearGradient id="pb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b8e96"/><stop offset="1" stop-color="#4b4d54"/></linearGradient></defs>
 <ellipse cx="250" cy="262" rx="220" ry="14" fill="#000" opacity=".12"/>
