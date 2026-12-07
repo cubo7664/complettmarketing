@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ComplettVerlag & Marketing</title>
+<meta name="description" content="Shopify-Beratung, Layout, Satz, Druckservice und Social Media aus über 40 Jahren Erfahrung – ComplettVerlag & Marketing, Armin Würfl, Thyrnau bei Passau.">
+<style>
+@font-face{font-family:Fraunces;src:url(fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree-700.woff2) format("woff2");font-weight:700;font-display:swap}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='white' stroke='black' stroke-width='3'/%3E%3Cpath d='M44.5 20.5A16 16 0 1 0 44.5 43.5' fill='none' stroke='%23e4007c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%230090cf'/%3E%3C/svg%3E">
+<style>
+/* VOICE  Handwerk mit Haltung: ein Setzer und Drucker, der heute Shops und Medien baut
+   IDEA   ein Druckbogen aus der Druckerei: Passerkreuze, Schnittmarken, CMYK-Kontrollstreifen
+   PICTURE ein Bogen, auf dem seine echten Produkte liegen: Magazin, Logbuch, Shop
+   COLOUR Papierweiß, Druckschwarz, Prozess-Magenta als Akzent, Cyan als zweite Farbe, Gelb sparsam
+   TYPE   Fraunces (Titel, wie eine Antiqua aus dem Setzkasten) + Figtree (Text)
+   LAYOUT Laptop: Titel oben links, Bogen groß rechts unten überlappend; Telefon: Titel, Bogen, Knöpfe */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--paper:light-dark(#f6f5f1,#1c1c20);--ink:light-dark(#111114,#f1efe9);--soft:light-dark(#55545c,#b4b2ba);--line:light-dark(#dcdad3,#33333a);--m:#e4007c;--c:light-dark(#0090cf,#2fb4ee);--y:#ffd800;--k:light-dark(#111114,#f1efe9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:22px;line-height:1.2}
+p{margin:0 0 1em}a{color:inherit}img{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,6vw,96px);padding-inline:max(5vw,16px)}
+.lead{font-size:19px;color:var(--soft);max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px Figtree,sans-serif;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--m);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ink)}.btn.mag{background:var(--m);border-color:var(--m);color:#fff}
+.mark{width:22px;height:22px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:46px;height:46px;flex:none}
+.logo b{display:block;font:800 22px/1 Fraunces,serif;letter-spacing:-.02em}
+.logo small{display:block;font-size:13px;color:var(--soft);margin-top:3px}
+.menu{display:flex;gap:4px 18px;margin-left:auto;flex-wrap:wrap}
+.menu a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
+.menu a:hover{color:var(--m)}
+@media(max-width:760px){.menu{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}.menu a{flex:none}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#start" aria-label="ComplettVerlag & Marketing, zur Startseite">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#cvm-mark"/></svg>
+      <span><b>Complett</b><small>Verlag &amp; Marketing</small></span>
+    </a>
+    <nav class="menu" aria-label="Hauptmenü">
+      <a href="#leistungen">Leistungen</a><a href="#preise">Shop-Beratung</a><a href="#projekte">Projekte</a><a href="#neustart">Neustart</a><a href="#empfehlungen">Empfehlungen</a><a href="#armin">Über mich</a><a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="cvm-mark" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M44.5 20.5A16 16 0 1 0 44.5 43.5" fill="none" stroke="#e4007c" stroke-width="7" stroke-linecap="round"/>
+      <path d="M32 0v64M0 32h64" stroke="currentColor" stroke-width="1.6"/>
+      <circle cx="32" cy="32" r="5" fill="#0090cf"/>
+    </symbol>
+  </defs>
+</svg>
+
+<style>
+.hero{background:#ffd800;color:#111;padding-bottom:0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0 0 0 45%;background:radial-gradient(circle,rgba(228,0,124,.28) 1.6px,transparent 2px) 0 0/16px 16px;-webkit-mask:linear-gradient(90deg,transparent,#000 40%);mask:linear-gradient(90deg,transparent,#000 40%)}
+.hero .wrap{position:relative}
+.hero .lead,.hero h1 span,.hero .facts span{color:#3d3500}
+.hero .facts{border-top-color:rgba(0,0,0,.2)}
+.hero .btn.ghost{border-color:#111;color:#111}
+.hero .btn.ghost:hover{background:#111;color:#ffd800}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,84px);font-weight:800}
+.hero h1 span{display:block;font-weight:400;font-size:.62em;color:var(--soft);margin-top:14px;letter-spacing:-.01em}
+.hero .lead{margin:22px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px;padding-top:22px;border-top:1px solid var(--line)}
+.facts b{display:block;font:800 clamp(26px,3vw,34px)/1 Fraunces,serif}
+.facts span{font-size:14px;color:var(--soft)}
+.sheet{position:relative;aspect-ratio:640/560}
+.sheet svg{position:absolute;inset:0;width:100%;height:100%}
+.strip{height:14px;background:linear-gradient(90deg,var(--c) 0 25%,var(--m) 25% 50%,var(--y) 50% 75%,var(--k) 75%);margin-top:clamp(32px,4vw,56px)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.sheet{max-width:560px;width:100%;margin:0 auto}}
+</style>
+<section class="band hero" id="start">
+  <div class="wrap">
+    <div>
+      <h1>Gestaltung, die verkauft.<span>Shops, Magazine und Bücher – mit 40 Jahren Erfahrung in Satz und Druck.</span></h1>
+      <p class="lead">Ich bin Armin Würfl: gelernter Schriftsetzer und Offsetdrucker, Medientechnologe, Verleger und seit über zehn Jahren Shopbetreiber. Ich zeige dir, warum ein Shop nicht verkauft, wie ein Layout wirkt und was du konkret ändern musst – telefonisch oder per Google Meet.</p>
+      <div class="cta">
+        <a class="btn mag" href="#preise">Shop-Check ab 19,99 €</a>
+        <a class="btn ghost" href="#projekte">Meine Projekte ansehen</a>
+      </div>
+      <div class="facts">
+        <div><b>40 Jahre</b><span>Berufserfahrung in Satz und Druck</span></div>
+        <div><b>2012</b><span>GS MotorradMagazin gegründet</span></div>
+        <div><b>2014</b><span>eigener Shopify-Shop</span></div>
+      </div>
+    </div>
+    <div class="sheet" aria-label="Druckbogen mit Arbeiten von Armin: Motorradmagazin, Reise-Logbuch und Onlineshop">
+      <svg viewBox="0 0 640 560" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3b66"/><stop offset="1" stop-color="#2f7ab8"/></linearGradient>
+          <linearGradient id="nav" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#142b42"/><stop offset="1" stop-color="#0166b1"/></linearGradient>
+          <g id="crop" stroke="currentColor" stroke-width="1.4"><path d="M0 18h-22M18 0v-22"/></g>
+          <g id="reg"><circle r="9" fill="none" stroke="currentColor" stroke-width="1.4"/><circle r="4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M-15 0h30M0-15v30" stroke="currentColor" stroke-width="1.4"/></g>
+        </defs>
+        <g><circle cx="560" cy="110" r="140" fill="#00a0e3"/><circle cx="96" cy="450" r="120" fill="#e4007c"/><circle cx="470" cy="510" r="80" fill="#111"/></g>
+        <g style="color:#555">
+          <rect x="44" y="40" width="560" height="470" fill="#fff" />
+          <rect x="54" y="52" width="560" height="470" fill="#000" opacity=".06"/>
+          <rect x="44" y="40" width="560" height="470" fill="#fff" stroke="#e2e0d8"/>
+          <use href="#crop" x="64" y="60"/><use href="#crop" x="584" y="60" transform="rotate(90 584 60)"/>
+          <use href="#crop" x="584" y="490" transform="rotate(180 584 490)"/><use href="#crop" x="64" y="490" transform="rotate(270 64 490)"/>
+          <use href="#reg" x="324" y="24"/><use href="#reg" x="324" y="534"/><use href="#reg" x="22" y="275"/><use href="#reg" x="624" y="275"/>
+        </g>
+        <g id="bar"></g>
+        <!-- Magazin -->
+        <g transform="rotate(-7 210 260)">
+          <rect x="96" y="96" width="232" height="318" fill="#000" opacity=".14" transform="translate(10 12)"/>
+          <rect x="96" y="96" width="232" height="318" fill="url(#sky)"/>
+          <path d="M96 330 L160 262 L196 298 L246 228 L328 318 V414 H96Z" fill="#e8eef3"/>
+          <path d="M96 352 L170 300 L222 340 L274 296 L328 340 V414 H96Z" fill="#c9d6df"/>
+          <path d="M96 414 Q200 360 328 392 V414Z" fill="#8a6a46"/>
+          <g transform="translate(170 352)"><circle cx="0" cy="34" r="18" fill="#111"/><circle cx="74" cy="34" r="18" fill="#111"/><circle cx="0" cy="34" r="7" fill="#999"/><circle cx="74" cy="34" r="7" fill="#999"/><path d="M0 34 L22 6 H52 L74 34 M30 6 L40 -10 H58" stroke="#111" stroke-width="7" fill="none" stroke-linejoin="round"/><rect x="24" y="-4" width="30" height="14" rx="4" fill="#0166b1"/></g>
+          <text x="112" y="138" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="40">GS</text>
+          <text x="168" y="138" fill="#fff" font-family="Figtree,sans-serif" font-weight="700" font-size="17">MotorradMagazin</text>
+          <rect x="112" y="152" width="104" height="5" fill="#e4007c"/>
+          <text x="112" y="186" fill="#fff" font-family="Figtree,sans-serif" font-size="13">Reisen · Technik · Zubehör</text>
+        </g>
+        <!-- Logbuch -->
+        <g transform="rotate(5 470 200)">
+          <rect x="378" y="78" width="176" height="236" rx="4" fill="#000" opacity=".14" transform="translate(9 11)"/>
+          <rect x="378" y="78" width="176" height="236" rx="4" fill="url(#nav)"/>
+          <rect x="378" y="78" width="14" height="236" fill="#0e2033"/>
+          <path d="M410 250 C440 210 470 270 500 220 S540 210 548 190" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="7 6"/>
+          <circle cx="410" cy="250" r="6" fill="#ffd800"/><circle cx="548" cy="190" r="6" fill="#e4007c"/>
+          <text x="404" y="120" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="25">My Next</text>
+          <text x="404" y="148" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="25">Ride</text>
+          <text x="404" y="172" fill="#cfe3f5" font-family="Figtree,sans-serif" font-size="12">Das Reise-Logbuch</text>
+        </g>
+        <!-- Shop -->
+        <g>
+          <rect x="300" y="300" width="290" height="190" rx="10" fill="#000" opacity=".16" transform="translate(9 11)"/>
+          <rect x="300" y="300" width="290" height="190" rx="10" fill="#fff" stroke="#d9d7d0"/>
+          <rect x="300" y="300" width="290" height="28" rx="10" fill="#efeee9"/>
+          <circle cx="318" cy="314" r="5" fill="#ff6159"/><circle cx="334" cy="314" r="5" fill="#ffbd2e"/><circle cx="350" cy="314" r="5" fill="#28c941"/>
+          <rect x="370" y="307" width="180" height="14" rx="7" fill="#fff"/>
+          <text x="316" y="354" fill="#111" font-family="Figtree,sans-serif" font-weight="700" font-size="14">BMW-GS.SHOP</text>
+          <g id="tiles"></g>
+          <rect x="316" y="456" width="120" height="22" rx="11" fill="#e4007c"/>
+          <text x="330" y="471" fill="#fff" font-family="Figtree,sans-serif" font-weight="700" font-size="12">In den Warenkorb</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="strip" aria-hidden="true"></div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.svc article{padding:30px 28px;border-radius:18px;--acc:#fff;position:relative;overflow:hidden}
+.svc article::after{content:"";position:absolute;right:-30px;bottom:-30px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,currentColor 1.4px,transparent 1.8px) 0 0/10px 10px;opacity:.22}
+.svc article:nth-child(1){background:#0090cf;color:#fff;--acc:#ffd800}
+.svc article:nth-child(2){background:#e4007c;color:#fff;--acc:#ffd800}
+.svc article:nth-child(3){background:#ffd800;color:#111;--acc:#e4007c}
+.svc article:nth-child(4){background:#111114;color:#fff;--acc:#00a0e3}
+.svc article:nth-child(5){background:#ffd800;color:#111;--acc:#0090cf}
+.svc article:nth-child(6){background:#e4007c;color:#fff;--acc:#00e0ff}
+.svc svg{width:48px;height:48px;margin-bottom:16px}
+.svc h3{margin-bottom:8px;font-size:24px}.svc p{color:inherit;opacity:.88;font-size:16px;margin:0}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
+.head p{margin:0}
+@media(max-width:860px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="leistungen">
+  <div class="wrap">
+    <div class="head"><h2>Alles aus einer Hand – vom ersten Entwurf bis zum fertigen Druck.</h2><p class="lead">Ich arbeite so, wie ich meine eigenen Projekte führe: ehrlich, praktisch und mit Blick auf das, was am Ende Umsatz bringt.</p></div>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<style>
+.price{background:#111114 radial-gradient(circle,rgba(228,0,124,.30) 1.4px,transparent 1.8px) 0 0/18px 18px;color:#fff}
+.price .lead{color:#c9c7d0}
+.price .how{color:#fff}.price .how b{color:#ffd800}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px;align-items:stretch}
+.tier{background:var(--bg);color:var(--ink);border-radius:14px;padding:30px 26px;display:flex;flex-direction:column;position:relative}
+.tier.top{outline:4px solid var(--m)}
+.tier .tag{position:absolute;top:-14px;left:26px;background:var(--m);color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
+.tier .t{font-size:15px;color:var(--soft);margin-bottom:4px}
+.tier:nth-child(1) .p{color:var(--c)}.tier:nth-child(2) .p{color:var(--m)}
+.tier .p{font:800 clamp(40px,4.4vw,52px)/1 Fraunces,serif;white-space:nowrap;margin:10px 0 4px}
+.tier .p small{font:500 15px Figtree,sans-serif;color:var(--soft)}
+.tier ul{list-style:none;padding:0;margin:18px 0 26px;flex:1}
+.tier li{padding:9px 0 9px 28px;border-top:1px solid var(--line);position:relative;font-size:16px}
+.tier li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:12px;border-radius:50%;border:2px solid var(--c)}
+.tier .btn{justify-content:center}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px;font-size:16px}
+.how b{display:block;font:600 20px Fraunces,serif;margin-bottom:4px}
+@media(max-width:900px){.tiers,.how{grid-template-columns:minmax(0,1fr)}.tier.top{order:-1}}
+</style>
+<section class="band price" id="preise">
+  <div class="wrap">
+    <div class="head"><h2>Shopify-Beratung für Einsteiger</h2><p class="lead">Dein Shop ist online, aber es kauft niemand? Ich schaue mir Startseite, Produktbilder, Texte und Designs mit den Augen eines Käufers an und sage dir, was du ändern solltest.</p></div>
+    <div class="tiers">
+      <article class="tier">
+        <div class="t">Erste Begutachtung</div><h3>Shop-Check</h3>
+        <div class="p">19,99 € <small>einmalig</small></div>
+        <ul><li>Ich prüfe deinen Shop auf den ersten Eindruck</li><li>Macht der Aufbau verkaufspsychologisch Sinn?</li><li>Wirken deine Designs und Produktbilder?</li><li>Kurze schriftliche Stellungnahme per E-Mail</li></ul>
+        <a class="btn ghost" href="#kontakt" data-pick="Shop-Check (19,99 €)">Shop-Check anfragen</a>
+      </article>
+      <article class="tier top">
+        <span class="tag">Am häufigsten gewählt</span>
+        <div class="t">30 Minuten Gespräch</div><h3>Shop-Beratung</h3>
+        <div class="p">49,99 € <small>/ 30 Min.</small></div>
+        <ul><li>Ausführliche Analyse vorab</li><li>Konkrete Verbesserungen für Startseite, Produkte und Kasse</li><li>Welche Apps und Tools sich lohnen – und welche nicht</li><li>Telefonisch oder per Google Meet</li></ul>
+        <a class="btn mag" href="#kontakt" data-pick="Shop-Beratung 30 Min. (49,99 €)">Termin buchen</a>
+      </article>
+      <article class="tier">
+        <div class="t">60 Minuten Gespräch</div><h3>Shop &amp; Social Media</h3>
+        <div class="p">99,99 € <small>/ 60 Min.</small></div>
+        <ul><li>Alles aus der Shop-Beratung</li><li>Optimierung Schritt für Schritt</li><li>Social Media: Kanäle, Beiträge, Reels, Pinterest</li><li>Zusammenfassung mit Aufgabenliste danach</li></ul>
+        <a class="btn ghost" href="#kontakt" data-pick="Shop & Social Media 60 Min. (99,99 €)">Termin buchen</a>
+      </article>
+    </div>
+    <div class="how">
+      <div><b>1. Buchen</b>Du wählst dein Paket und bezahlst sicher online.</div>
+      <div><b>2. Termin wählen</b>Danach suchst du dir im Kalender einen freien Termin aus.</div>
+      <div><b>3. Gespräch</b>Ich rufe dich an oder wir treffen uns per Google Meet.</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:40px}
+.card{display:flex;flex-direction:column}
+.cover{aspect-ratio:4/5;border-radius:6px;overflow:hidden;position:relative;margin-bottom:14px}
+.cover svg,.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .k{font-size:14px;color:var(--m);font-weight:700;margin-bottom:4px}
+.card h3{margin-bottom:6px}.card p{font-size:16px;color:var(--soft);margin:0}
+@media(max-width:1000px){.proj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projekte">
+  <div class="wrap">
+    <div class="head"><h2>Das mache ich – meine eigenen Projekte</h2><p class="lead">Jedes Projekt hier habe ich selbst konzipiert, gestaltet und umgesetzt. Was ich in der Beratung empfehle, habe ich vorher an mir selbst ausprobiert.</p></div>
+    <div class="proj" id="proj"></div>
+  </div>
+</section>
+
+<style>
+.neu{background:#0090cf;color:#fff}
+.neu .lead{color:#e3f4fc}.neu .note{color:#e3f4fc;border-left-color:#ffd800}
+.neu .offer{color:var(--ink)}
+.neu .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}
+.book{aspect-ratio:3/4;max-width:340px;width:100%;margin:0 auto;position:relative}
+.book svg{position:absolute;inset:0;width:100%;height:100%}
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
+.offer{background:var(--bg);border-radius:12px;padding:20px;border:1px solid var(--line)}
+.offer b{display:block;font:600 20px Fraunces,serif;margin-bottom:4px}
+.offer span{font-size:15px;color:var(--soft)}
+.note{font-size:14px;color:var(--soft);border-left:3px solid var(--c);padding-left:12px;margin:0}
+@media(max-width:860px){.neu .wrap,.offers{grid-template-columns:minmax(0,1fr)}.book{max-width:240px}}
+</style>
+<section class="band neu" id="neustart">
+  <div class="wrap">
+    <div class="book" aria-hidden="true">
+      <svg viewBox="0 0 300 400">
+        <rect x="14" y="14" width="272" height="372" rx="6" fill="#000" opacity=".15"/>
+        <rect x="0" y="0" width="272" height="372" rx="6" fill="#0b4f6c"/>
+        <rect x="0" y="0" width="18" height="372" fill="#083b51"/>
+        <path d="M40 300 H90 V250 H140 V200 H190 V150 H240" stroke="#ffd800" stroke-width="10" fill="none" stroke-linejoin="round"/>
+        <circle cx="240" cy="150" r="12" fill="#fff"/>
+        <text x="40" y="70" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="34">Raus aus</text>
+        <text x="40" y="108" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="34">den Schulden</text>
+        <text x="40" y="136" fill="#bfe3ee" font-family="Figtree,sans-serif" font-size="14">Ein Ratgeber aus eigener Erfahrung</text>
+        <text x="40" y="346" fill="#bfe3ee" font-family="Figtree,sans-serif" font-size="13">Arbeitstitel · erscheint bald</text>
+      </svg>
+    </div>
+    <div>
+      <h2>Neustart: Wege aus der Schuldenfalle</h2>
+      <p class="lead" style="margin-top:18px">Mahnbescheide, Gerichtsvollzieher, Gespräche mit der Bank – ich weiß aus eigener Erfahrung, wie sich das anfühlt und wie man wieder Boden unter die Füße bekommt. Dieses Wissen gebe ich weiter.</p>
+      <div class="offers">
+        <div class="offer"><b>Der Ratgeber</b><span>Lösungsansätze, Musterschreiben und ein klarer Fahrplan – als Buch und E-Book.</span></div>
+        <div class="offer"><b>Telefonisches Gespräch</b><span>Wir sortieren deine Lage gemeinsam und überlegen die nächsten Schritte. Preis auf Anfrage.</span></div>
+      </div>
+      <p class="note">Ich teile meine persönlichen Erfahrungen. Das ist keine Rechts- oder Schuldnerberatung. Für rechtliche Fragen und ein Insolvenzverfahren helfen anerkannte Schuldnerberatungsstellen, Verbraucherzentralen oder ein Anwalt.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.rec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.rc{border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.rc .ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:#fff;font:800 18px Fraunces,serif}
+.rc h3{font-size:20px}.rc p{font-size:15px;color:var(--soft);margin:0;flex:1}
+.rc a{font-weight:700;color:var(--m);text-decoration:none;font-size:15px}
+.small{font-size:14px;color:var(--soft);margin-top:18px}
+@media(max-width:900px){.rec{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.rec{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="empfehlungen">
+  <div class="wrap">
+    <div class="head"><h2>Werkzeuge und Bücher, die ich selbst nutze</h2><p class="lead">Keine langen Listen, nur was sich in meinen eigenen Shops und Projekten bewährt hat.</p></div>
+    <div class="rec" id="rec"></div>
+    <p class="small">* Werbung: Mit einem Stern markierte Links sind Partnerlinks. Kaufst du darüber, bekomme ich eine kleine Provision – für dich ändert sich am Preis nichts.</p>
+  </div>
+</section>
+
+<style>
+.me{background:#e4007c;color:#fff}
+.me .lead{color:#ffe3f1;max-width:none}.me .tl li{border-top-color:rgba(255,255,255,.3)}.me .tl b{color:#ffd800}
+.me .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
+.stick{aspect-ratio:5/3;position:relative}
+.stick svg{position:absolute;inset:0;width:100%;height:100%}
+.tl{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:16px}
+.tl b{font:700 18px Fraunces,serif;white-space:nowrap}
+@media(max-width:860px){.me .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band me" id="armin">
+  <div class="wrap">
+    <div>
+      <h2>Vom Bleisatz zum Onlineshop</h2>
+      <p class="lead" style="margin-top:18px">Ich bin gelernter Schriftsetzer und Offsetdrucker. Angefangen habe ich, als Buchstaben noch aus Blei waren. Seitdem habe ich 40 Jahre Berufserfahrung gesammelt, davon 35 Jahre mit meiner eigenen Druckerei. Ich bin Medientechnologe, habe die Ausbildereignungsprüfung abgelegt und war Dozent für Medientechnologie am bfz in Passau. Heute bin ich Herausgeber und Shopbetreiber und gestalte für Kunden Magazine, Shops und Werbung.</p>
+      <ul class="tl">
+        <li><b>Ausbildung</b><span>Schriftsetzer und Offsetdrucker, später Medientechnologe</span></li>
+        <li><b>1983</b><span>Gründung der Druckerei ComplettDruck</span></li>
+        <li><b>AEVO</b><span>Ausbildereignungsprüfung abgelegt</span></li>
+        <li><b>bfz Passau</b><span>Dozent für Medientechnologie</span></li>
+        <li><b>2012</b><span>erste Ausgabe des GS MotorradMagazin</span></li>
+        <li><b>2014</b><span>Start des Onlineshops BMW-GS.SHOP auf Shopify</span></li>
+        <li><b>seit 18 J.</b><span>jährliches Mietermagazin der Wohnungsgenossenschaft Passau</span></li>
+        <li><b>heute</b><span>Verlag, Layoutbüro, Shop- und Social-Media-Beratung</span></li>
+      </ul>
+    </div>
+    <div class="stick" aria-hidden="true"><svg viewBox="0 0 500 300" id="stick"></svg></div>
+  </div>
+</section>
+
+<style>
+.ct .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px)}
+.ct dl{margin:24px 0 0;display:grid;gap:14px}
+.ct dt{font-size:14px;color:var(--soft)}.ct dd{margin:0;font-weight:700;font-size:18px}
+form{display:grid;gap:14px;background:var(--paper);border-top:8px solid #ffd800;padding:clamp(20px,3vw,32px);border-radius:14px}
+label{font-weight:500;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px Figtree,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ok{display:none;padding:14px;border-radius:10px;background:color-mix(in srgb,var(--c) 18%,var(--bg));font-size:15px}
+@media(max-width:860px){.ct .wrap,.row2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ct" id="kontakt">
+  <div class="wrap">
+    <div>
+      <h2>Lass uns über dein Projekt sprechen.</h2>
+      <p class="lead" style="margin-top:18px">Schreib mir kurz, worum es geht – Shop, Layout, Druck oder Social Media. Ich melde mich in der Regel innerhalb von zwei Werktagen.</p>
+      <dl>
+        <div><dt>E-Mail</dt><dd><a href="mailto:armin@complettmarketing.de">armin@complettmarketing.de</a></dd></div>
+        <div><dt>Telefon</dt><dd><a href="tel:+4985011758">08501 / 1758</a></dd></div>
+        <div><dt>Adresse</dt><dd>Firmianstr. 27, 94136 Thyrnau bei Passau</dd></div>
+      </dl>
+    </div>
+    <form id="f" novalidate>
+      <div class="row2">
+        <label for="fn">Name<input id="fn" name="name" required autocomplete="name"></label>
+        <label for="fe">E-Mail<input id="fe" name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <label for="fs">Worum geht es?
+        <select id="fs" name="thema">
+          <option>Shop-Check (19,99 €)</option><option>Shop-Beratung 30 Min. (49,99 €)</option><option>Shop &amp; Social Media 60 Min. (99,99 €)</option><option>Layout &amp; Satz</option><option>Druckservice</option><option>Social Media</option><option>Neustart / Schulden-Gespräch</option><option>Etwas anderes</option>
+        </select>
+      </label>
+      <label for="fu">Adresse deines Shops (falls vorhanden)<input id="fu" name="shop" type="url" placeholder="https://"></label>
+      <label for="fm">Nachricht<textarea id="fm" name="msg" required></textarea></label>
+      <button class="btn mag" type="submit" style="justify-self:start">Anfrage senden</button>
+      <div class="ok" id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<style>
+.legal{display:none;background:var(--paper);border-top:2px solid var(--ink)}
+.legal:target{display:block}
+.legal .wrap{max-width:780px}
+.legal h2{margin-bottom:8px}.legal h3{margin:28px 0 8px;font-size:20px}
+.legal p,.legal li{font-size:16px}.legal .back{margin-top:28px}
+</style>
+<section class="band legal" id="impressum" aria-label="Impressum">
+  <div class="wrap">
+    <h2>Impressum</h2>
+    <p>Angaben gemäß § 5 DDG</p>
+    <p><b>ComplettVerlag &amp; Marketing</b><br>Inhaber Armin Würfl<br>Firmianstr. 27<br>94136 Thyrnau<br>Deutschland</p>
+    <h3>Kontakt</h3>
+    <p>Telefon: +49 (0) 8501 1758<br>E-Mail: armin@complettmarketing.de</p>
+    <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
+    <p>Armin Würfl, Firmianstr. 27, 94136 Thyrnau</p>
+    <h3>Verbraucherstreitbeilegung</h3>
+    <p>Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+    <h3>Hinweis zu Werbelinks</h3>
+    <p>Diese Seite enthält Links zu Partnern (z. B. Shopsysteme, Bücher, Werkzeuge). Wenn du darüber etwas kaufst oder bestellst, erhalte ich unter Umständen eine Provision. Für dich ändert sich der Preis nicht. Solche Links sind mit einem Stern als Werbung gekennzeichnet.</p>
+    <h3>Haftung für Inhalte und Links</h3>
+    <p>Ich bin für eigene Inhalte nach den allgemeinen Gesetzen verantwortlich. Für Inhalte externer Seiten, auf die ich verlinke, sind ausschließlich deren Betreiber verantwortlich. Bei Bekanntwerden von Rechtsverletzungen entferne ich entsprechende Links umgehend.</p>
+    <h3>Urheberrecht</h3>
+    <p>Texte, Gestaltungen und Fotos auf dieser Seite unterliegen dem Urheberrecht. Eine Verwendung außerhalb der gesetzlichen Grenzen bedarf meiner Zustimmung.</p>
+    <a class="btn ghost back" href="#start">Zurück zur Startseite</a>
+  </div>
+</section>
+<section class="band legal" id="datenschutz" aria-label="Datenschutzerklärung">
+  <div class="wrap">
+    <h2>Datenschutzerklärung</h2>
+    <p>Stand: Dezember 2026</p>
+    <h3>1. Verantwortlicher</h3>
+    <p>ComplettVerlag &amp; Marketing, Inhaber Armin Würfl, Firmianstr. 27, 94136 Thyrnau, Deutschland<br>E-Mail: armin@complettmarketing.de, Telefon: +49 (0) 8501 1758</p>
+    <h3>2. Hosting und Server-Logfiles</h3>
+    <p>Beim Aufruf dieser Seite speichert der Server des Hosting-Anbieters automatisch technische Daten, zum Beispiel IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp und Betriebssystem. Das ist für den sicheren Betrieb der Seite nötig (Art. 6 Abs. 1 lit. f DSGVO). Die Logfiles werden nach kurzer Zeit gelöscht. Hosting-Anbieter ist GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (Dienst GitHub Pages). Dabei kann eine Übermittlung in die USA stattfinden; GitHub ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
+    <h3>3. Cookies, Statistik und Schriftarten</h3>
+    <p>Diese Seite setzt keine Cookies und verwendet keine Statistik- oder Werbedienste. Schriftarten werden von unserem eigenen Server geladen, nicht von Google.</p>
+    <h3>4. Kontaktaufnahme</h3>
+    <p>Wenn du mich per E-Mail, über das Kontaktformular oder per Telefon kontaktierst, speichere ich deine Angaben, um dein Anliegen zu bearbeiten (Art. 6 Abs. 1 lit. b oder f DSGVO). Das Kontaktformular übermittelt keine Daten an einen Server, sondern öffnet dein eigenes E-Mail-Programm mit einer vorbereiteten Nachricht. Ich lösche deine Angaben, wenn sie nicht mehr nötig sind und keine Aufbewahrungspflichten bestehen.</p>
+    <h3>5. Buchung, Bezahlung und Termine</h3>
+    <p>Beratungspakete buchst und bezahlst du über Digistore24 (Digistore24 GmbH, St.-Godehard-Straße 32, 31139 Hildesheim). Digistore24 ist dabei Vertragspartner und Verkäufer und verarbeitet deine Bestell- und Zahlungsdaten nach eigener Datenschutzerklärung. Den Gesprächstermin wählst du anschließend über die Terminbuchung von Google Kalender; dort gibst du Name und E-Mail-Adresse an. Videogespräche finden über Google Meet statt. Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Rechtsgrundlage ist die Durchführung des Vertrags (Art. 6 Abs. 1 lit. b DSGVO). Dabei kann eine Übermittlung in die USA stattfinden; Google ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
+    <h3>6. Externe Links und Partner</h3>
+    <p>Auf dieser Seite stehen Links zu Partnern, zum Beispiel Shopify, Amazon oder Digistore24. Erst wenn du einen Link anklickst, werden Daten an den jeweiligen Anbieter übertragen. Diese Anbieter können Cookies setzen, um Vermittlungen zuzuordnen. Dafür gelten deren Datenschutzerklärungen. Ich habe darauf keinen Einfluss.</p>
+    <h3>7. Deine Rechte</h3>
+    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Eine erteilte Einwilligung kannst du jederzeit widerrufen. Wende dich dafür an die oben genannte Adresse.</p>
+    <h3>8. Beschwerderecht</h3>
+    <p>Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren. Zuständig ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach.</p>
+    <h3>9. Änderungen</h3>
+    <p>Ich passe diese Erklärung an, wenn sich Funktionen der Seite ändern, zum Beispiel bei neuen Diensten oder einem Newsletter.</p>
+    <a class="btn ghost back" href="#start">Zurück zur Startseite</a>
+  </div>
+</section>
+
+<style>
+footer{background:var(--ink);color:var(--bg);padding:40px max(5vw,16px) 28px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+footer .logo small{color:color-mix(in srgb,var(--bg) 65%,var(--ink))}
+footer nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+footer nav a{text-decoration:none;padding:8px 0}
+footer p{width:100%;font-size:14px;color:color-mix(in srgb,var(--bg) 60%,var(--ink));margin:8px 0 0;border-top:1px solid color-mix(in srgb,var(--bg) 20%,var(--ink));padding-top:18px}
+</style>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#start"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#cvm-mark"/></svg><span><b>Complett</b><small>Verlag &amp; Marketing</small></span></a>
+    <nav aria-label="Rechtliches"><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="#kontakt">Kontakt</a></nav>
+    <p>ComplettVerlag &amp; Marketing · Inhaber Armin Würfl · Firmianstr. 27 · 94136 Thyrnau · Herausgeber des GS MotorradMagazin</p>
+  </div>
+</footer>
+
+<script>
+{
+const svc=[
+ ['Shopify-Beratung','Shop-Check, Verkaufspsychologie, Produktseiten, Apps und Kasse – für Einsteiger verständlich erklärt.','shop'],
+ ['Layout & Satz','Magazine, Broschüren, Bücher, Mieterzeitungen und Kataloge. Saubere Typografie, druckfertig angelegt.','lay'],
+ ['Druckservice','Vom Flyer bis zum Magazin: Ich kümmere mich um Druckdaten, Papier, Angebot und Abwicklung mit der Druckerei.','prt'],
+ ['Social Media','Facebook, Instagram, Pinterest und Reels: Planung, Gestaltung und Beratung, damit dein Shop gefunden wird.','soc'],
+ ['Verlag & Bücher','Eigene Magazine und Bücher, Logbücher und Self-Publishing bei Amazon – von der Idee bis zum Verkauf.','pub'],
+ ['Print on Demand','Textil-Designs, Mockups und Produktanlage bei POD-Anbietern – ohne eigenes Lager.','pod']
+];
+const ic={
+ shop:'<rect x="6" y="14" width="32" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M6 20h32M14 14V9a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="22" cy="29" r="4" fill="var(--acc)"/>',
+ lay:'<rect x="6" y="6" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="11" y="11" width="22" height="9" fill="var(--acc)"/><path d="M11 25h22M11 30h14" stroke="currentColor" stroke-width="2.5"/>',
+ prt:'<circle cx="22" cy="22" r="15" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M22 2v40M2 22h40" stroke="currentColor" stroke-width="2"/><circle cx="22" cy="22" r="6" fill="var(--acc)"/>',
+ soc:'<rect x="9" y="4" width="26" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M18 17l9 5-9 5z" fill="var(--acc)"/>',
+ pub:'<path d="M22 10C16 6 10 6 5 8v26c5-2 11-2 17 2 6-4 12-4 17-2V8c-5-2-11-2-17 2z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M22 10v26" stroke="var(--acc)" stroke-width="2.5"/>',
+ pod:'<path d="M14 6l-9 6 4 7 4-2v21h18V17l4 2 4-7-9-6c-1 4-4 6-8 6s-7-2-8-6z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><circle cx="22" cy="24" r="4" fill="var(--acc)"/>'
+};
+document.getElementById('svc').innerHTML=svc.map(s=>`<article><svg viewBox="0 0 44 44" aria-hidden="true">${ic[s[2]]}</svg><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join('');
+
+const cov={
+ mag:`<rect width="400" height="500" fill="#0d3b66"/><path d="M0 330L90 240 150 300 230 190 400 320V500H0Z" fill="#e8eef3"/><path d="M0 380L120 310 200 370 290 300 400 360V500H0Z" fill="#b8c9d6"/><text x="28" y="78" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="64">GS</text><text x="28" y="112" fill="#fff" font-family="Figtree,sans-serif" font-weight="700" font-size="26">MotorradMagazin</text><rect x="28" y="128" width="120" height="6" fill="#e4007c"/>`,
+ shop:`<rect width="400" height="500" fill="#f2f1ec"/><rect x="30" y="40" width="340" height="420" rx="12" fill="#fff" stroke="#ddd"/><rect x="30" y="40" width="340" height="36" rx="12" fill="#e9e8e2"/><circle cx="54" cy="58" r="6" fill="#ff6159"/><circle cx="74" cy="58" r="6" fill="#ffbd2e"/><circle cx="94" cy="58" r="6" fill="#28c941"/><rect x="30" y="76" width="340" height="120" fill="#142b42"/><text x="52" y="130" fill="#fff" font-family="Figtree,sans-serif" font-weight="700" font-size="30">BMW-GS.SHOP</text><text x="52" y="162" fill="#9fc3e6" font-family="Figtree,sans-serif" font-size="15">powered by GS MotorradMagazin</text>${[0,1,2,3].map(i=>`<rect x="${52+(i%2)*156}" y="${216+Math.floor(i/2)*120}" width="140" height="80" rx="8" fill="${['#e6edf3','#f3e6ee','#fdf6d6','#e7e7e7'][i]}"/><rect x="${52+(i%2)*156}" y="${304+Math.floor(i/2)*120}" width="${70+i*8}" height="9" rx="4" fill="#ccc"/><rect x="${160+(i%2)*156}" y="${304+Math.floor(i/2)*120}" width="32" height="9" rx="4" fill="#e4007c"/>`).join('')}`,
+ spur:`<rect width="400" height="500" fill="#142b42"/><path d="M0 380C80 300 140 420 220 330S360 260 400 280V500H0Z" fill="#0166b1"/><path d="M40 470C90 400 70 330 150 300S260 230 300 150 360 80 380 60" stroke="#fff" stroke-width="10" fill="none" stroke-dasharray="18 14"/><text x="28" y="78" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="40">Motorrad</text><text x="28" y="122" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="40">Spuren</text><text x="28" y="150" fill="#9fc3e6" font-family="Figtree,sans-serif" font-size="17">Reisen, die bleiben</text>`,
+ log:`<rect width="400" height="500" fill="#f2f1ec"/><rect x="80" y="60" width="240" height="340" rx="6" fill="#0166b1"/><rect x="80" y="60" width="18" height="340" fill="#0e2033"/><text x="116" y="120" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="34">My Next</text><text x="116" y="160" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="34">Ride</text><path d="M116 330c40-60 80 20 120-40s50-30 60-40" stroke="#ffd800" stroke-width="6" fill="none" stroke-dasharray="10 8"/><rect x="80" y="430" width="240" height="10" rx="5" fill="#000" opacity=".1"/>`,
+ wgp:`<rect width="400" height="500" fill="#fff"/><rect width="400" height="150" fill="#3a8f5c"/><text x="28" y="70" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="36">Mieter</text><text x="28" y="112" fill="#fff" font-family="Fraunces,serif" font-weight="800" font-size="36">magazin</text>${[0,1,2].map(i=>`<rect x="${28+i*124}" y="180" width="108" height="150" fill="${['#cfe6d8','#e7efe2','#d9e9f1'][i]}"/><path d="M${40+i*124} 300l20-40 20 20 20-50 18 70z" fill="#3a8f5c" opacity=".55"/>`).join('')}${[0,1,2,3,4,5].map(i=>`<rect x="28" y="${356+i*20}" width="${i%3==2?220:344}" height="8" fill="#ddd"/>`).join('')}`,
+ kdp:`<rect width="400" height="500" fill="#ffe14d"/>${[['#e4007c',-8,60],['#0090cf',4,150],['#00a86b',-3,240]].map((b,i)=>`<g transform="rotate(${b[1]} 200 ${b[2]+90})"><rect x="90" y="${b[2]}" width="220" height="180" rx="6" fill="${b[0]}"/><rect x="110" y="${b[2]+24}" width="120" height="14" rx="7" fill="#fff"/><rect x="110" y="${b[2]+48}" width="80" height="10" rx="5" fill="#fff" opacity=".7"/></g>`).join('')}`,
+ hoam:`<rect width="400" height="500" fill="#e9f2fb"/>${Array.from({length:30},(_,i)=>`<path d="M${(i%6)*70} ${Math.floor(i/6)*100} l35 50 -35 50 -35 -50z" fill="${i%2?'#2a7bd4':'#fff'}" opacity=".9"/>`).join('')}<rect x="40" y="170" width="320" height="160" rx="10" fill="#fff"/><text x="200" y="262" text-anchor="middle" fill="#123" font-family="Fraunces,serif" font-weight="800" font-size="40">Hoamatladl</text><text x="200" y="296" text-anchor="middle" fill="#2a7bd4" font-family="Figtree,sans-serif" font-size="17">Bayerische Shirts &amp; Schmuck</text>`,
+ druck:`<rect width="400" height="500" fill="#1b1b1f"/>${'COMPLETT'.split('').map((c,i)=>`<g transform="translate(${30+(i%4)*86} ${70+Math.floor(i/4)*120})"><rect width="74" height="96" rx="4" fill="#5d5f66"/><rect width="74" height="96" rx="4" fill="url(#lead)" opacity=".4"/><text x="37" y="72" text-anchor="middle" fill="#c9cbd1" font-family="Fraunces,serif" font-weight="800" font-size="64" transform="scale(-1 1) translate(-74 0)">${c}</text></g>`).join('')}<rect x="30" y="340" width="340" height="16" fill="#00a0e3"/><rect x="30" y="356" width="340" height="16" fill="#e4007c"/><rect x="30" y="372" width="340" height="16" fill="#ffd800"/><text x="30" y="440" fill="#fff" font-family="Fraunces,serif" font-weight="600" font-size="28">ComplettDruck</text><text x="30" y="468" fill="#aaa" font-family="Figtree,sans-serif" font-size="17">1983 – 2018</text>`
+};
+const proj=[
+ ['mag','Herausgeber · Layout','GS MotorradMagazin','Das Magazin für BMW-GS-Fahrer: Reiseberichte, Technik und Zubehör. Konzept, Satz und Fotos aus einer Hand, seit 2012.'],
+ ['shop','Shopify · seit 2014','BMW-GS.SHOP','Mein eigener Onlineshop mit Zubehör und eigenen Textil-Designs. Hier teste ich alles, was ich in der Beratung empfehle.'],
+ ['spur','Webseite · Podcast','MotorradSpuren','Kostenlose Reiseplattform für Motorradfahrer mit Geschichten, Podcast und Partner-Hotels.'],
+ ['log','Buch · Eigenverlag','My Next Ride','Das Reise-Logbuch für Motorradfahrer, gestaltet und verlegt von mir, erhältlich im BMW-GS.SHOP.'],
+ ['wgp','Kundenprojekt · jährlich','Mietermagazin WGP','Das Mietermagazin der Wohnungsgenossenschaft Passau – seit 18 Jahren gestaltet und gedruckt.'],
+ ['kdp','Self-Publishing','Logbücher bei Amazon','Eine ganze Reihe von Log- und Malbüchern, die ich selbst gestaltet und bei Amazon veröffentlicht habe.'],
+ ['hoam','Shopify · Design','Hoamatladl','Ein eigener bayerischer Shop für Shirts und Trachtenschmuck – vom Logo bis zur Produktseite.'],
+ ['druck','Wo alles anfing','ComplettDruck','Meine Druckerei, 35 Jahre lang. Daher kommt mein Wissen über Papier, Farbe und saubere Druckdaten.']
+];
+const defs='<defs><linearGradient id="lead" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient></defs>';
+const pics={mag:'img/mag.jpg',shop:'img/shop.jpg',spur:'img/spur.jpg',log:'img/log.jpg'};
+document.getElementById('proj').innerHTML=proj.map(p=>`<article class="card"><div class="cover">${pics[p[0]]?`<img src="${pics[p[0]]}" alt="${p[2]}" loading="lazy">`:`<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${defs}${cov[p[0]]}</svg>`}</div><div class="k">${p[1]}</div><h3>${p[2]}</h3><p>${p[3]}</p></article>`).join('');
+
+const rec=[
+ ['S','#5e8e3e','Shopify','Das Shopsystem, mit dem ich seit 2014 arbeite. Ideal für Einsteiger ohne Technikwissen.','Kostenlos testen*'],
+ ['P','#e4007c','Print on Demand','Shirts und Hoodies mit eigenem Design verkaufen, ohne Lager. So läuft mein Textilsortiment.','Anbieter ansehen*'],
+ ['B','#0090cf','Bücher zur Verkaufspsychologie','Die Bücher, die meinen Blick auf Shops am meisten verändert haben.','Zur Buchliste*'],
+ ['K','#111114','KI-Werkzeuge','Mit welchen Tools ich Bilder, Reels und Texte für meine Shops erstelle.','Meine Auswahl*']
+];
+document.getElementById('rec').innerHTML=rec.map(r=>`<article class="rc"><div class="ic" style="background:${r[1]}">${r[0]}</div><h3>${r[2]}</h3><p>${r[3]}</p><a href="#empfehlungen">${r[4]}</a></article>`).join('');
+
+/* Winkelhaken mit Bleilettern */
+const st=document.getElementById('stick');
+const L='ARMIN'.split('');
+st.innerHTML=`<defs><linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9dbe0"/><stop offset="1" stop-color="#8d9098"/></linearGradient><linearGradient id="pb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b8e96"/><stop offset="1" stop-color="#4b4d54"/></linearGradient></defs>
+<ellipse cx="250" cy="262" rx="220" ry="14" fill="#000" opacity=".12"/>
+<rect x="40" y="200" width="420" height="48" rx="4" fill="url(#steel)"/><rect x="40" y="200" width="420" height="6" fill="#fff" opacity=".6"/>
+<rect x="40" y="96" width="22" height="152" rx="3" fill="url(#steel)"/><rect x="430" y="110" width="30" height="138" rx="3" fill="url(#steel)"/><circle cx="445" cy="140" r="7" fill="#6d7078"/>
+${L.map((c,i)=>`<g transform="translate(${72+i*64} 112)"><rect width="56" height="88" rx="3" fill="url(#pb)"/><rect width="56" height="8" fill="#fff" opacity=".25"/><text x="28" y="64" text-anchor="middle" font-family="Fraunces,serif" font-weight="800" font-size="52" fill="#2a2b30" transform="scale(-1 1) translate(-56 0)">${c}</text></g>`).join('')}
+<g transform="translate(396 30) rotate(14)"><rect width="56" height="80" rx="3" fill="#ffd800"/><text x="28" y="58" text-anchor="middle" font-family="Fraunces,serif" font-weight="800" font-size="50" fill="#111" transform="scale(-1 1) translate(-56 0)">&amp;</text></g>`;
+
+/* Hero: Kontrollstreifen und Shop-Kacheln */
+const bar=document.getElementById('bar');
+const cols=['#00a0e3','#e4007c','#ffd800','#111','#7fd0f1','#f27fbd','#ffeb80','#888'];
+bar.innerHTML=cols.map((c,i)=>`<rect x="${76+i*22}" y="470" width="18" height="18" fill="${c}"/>`).join('');
+document.getElementById('tiles').innerHTML=[0,1,2,3].map(i=>`<rect x="${316+i*66}" y="368" width="58" height="56" rx="5" fill="${['#e6edf3','#f3e6ee','#fdf6d6','#e7e7e7'][i]}"/><rect x="${316+i*66}" y="430" width="44" height="7" rx="3" fill="#ccc"/>`).join('');
+
+/* Paket-Knöpfe füllen das Formular vor */
+const sel=document.getElementById('fs');
+document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>{sel.value=b.dataset.pick;}));
+
+/* Formular: öffnet eine fertige E-Mail */
+const f=document.getElementById('f'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const d=new FormData(f);
+  if(!d.get('name')||!d.get('email')||!d.get('msg')){ok.style.display='block';ok.textContent='Bitte Name, E-Mail und Nachricht ausfüllen.';return}
+  const body=`Name: ${d.get('name')}\nE-Mail: ${d.get('email')}\nThema: ${d.get('thema')}\nShop: ${d.get('shop')||'-'}\n\n${d.get('msg')}`;
+  location.href='mailto:armin@complettmarketing.de?subject='+encodeURIComponent('Anfrage: '+d.get('thema'))+'&body='+encodeURIComponent(body);
+  ok.style.display='block';ok.textContent='Dein E-Mail-Programm öffnet sich mit deiner Anfrage. Falls nicht, schreib bitte direkt an armin@complettmarketing.de.';
+});
+}
+</script>
+</body>
+</html>
