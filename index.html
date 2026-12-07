@@ -493,7 +493,7 @@ const rec=[
  ['P','#3a8fd9','130 KI-Prompts für Produkttexte','Fertige Vorlagen für Produktbeschreibungen, Stichpunkte und SEO-Texte für Shopify, Amazon und Etsy.','https://www.digistore24.com/redir/60417/motorradspuren/','Zu den Prompts*'],
  ['C','#f8ad04','Copywriting lernen','E-Book über Texte, die verkaufen: Überschriften, Nutzen statt Merkmale und klare Aufforderungen.','https://www.digistore24.com/redir/57239/motorradspuren/','Zum E-Book*'],
  ['G','#111114','ChatGPT für Selbstständige','E-Book: Wie du mit KI im Alltag Zeit sparst – bei Texten, E-Mails, Ideen und Planung.','https://www.digistore24.com/redir/57065/motorradspuren/','Zum E-Book*'],
- ['K','#054c89','KlickTipp','E-Mail-Marketing für Shops: Newsletter, automatische Mails und Kundenlisten in einem Werkzeug.','https://www.digistore24.com/redir/5609/motorradspuren/','KlickTipp ansehen*'],
+ ['K','#054c89','KlickTipp','E-Mail-Marketing für Shops: Newsletter, automatische Mails und Kundenlisten in einem Werkzeug.','https://www.klicktipp.com/?a=235561','KlickTipp ansehen*'],
  ['S','#5e8e3e','Shopify','Das Shopsystem, mit dem ich seit 2014 arbeite. Ideal für Einsteiger ohne Technikwissen.','https://www.shopify.com/de','Shopify ansehen']
 ];
 document.getElementById('rec').innerHTML=rec.map(r=>`<article class="rc"><div class="ic" style="background:${r[1]};color:${r[1]==='#f8ad04'?'#111':'#fff'}">${r[0]}</div><h3>${r[2]}</h3><p>${r[3]}</p><a href="${r[4]}" target="_blank" rel="${r[5].endsWith('*')?'sponsored ':''}noopener">${r[5]}</a></article>`).join('');
